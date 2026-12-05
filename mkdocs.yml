@@ -1,5 +1,5 @@
 site_name: Mohammad Khazaei
-site_description: example
+site_description: Mohammad Khazaee Website Software Engineer 
 site_url: http://Mohammad-Khazaei.github.io
 
 theme:
@@ -9,4 +9,4 @@ plugins:
   - search
   - blog
 extra:
-  generator: false
+  generator: True
