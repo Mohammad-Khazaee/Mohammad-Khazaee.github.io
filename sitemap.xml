@@ -2,10 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>http://Mohammad-Khazaei.github.io/</loc>
-         <lastmod>2025-11-30</lastmod>
+         <lastmod>2026-12-05</lastmod>
     </url>
     <url>
          <loc>http://Mohammad-Khazaei.github.io/blog/</loc>
-         <lastmod>2025-11-30</lastmod>
+         <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+         <loc>http://Mohammad-Khazaei.github.io/blog/computer-using-only-storage/</loc>
+         <lastmod>2026-12-05</lastmod>
     </url>
 </urlset>
