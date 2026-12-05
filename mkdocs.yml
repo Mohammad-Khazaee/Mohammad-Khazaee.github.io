@@ -5,8 +5,13 @@ site_url: http://Mohammad-Khazaei.github.io
 theme:
   name: material
 
+extra_javascript:
+  - javascripts/rtl.js
+
 plugins:
   - search
   - blog
 extra:
   generator: True
+markdown_extensions:
+  - md_in_html
